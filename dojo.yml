@@ -30,12 +30,12 @@ modules:
       start: "2025-08-21T12:00:00-07:00"
       stop: "2025-10-31T23:59:59-07:00"
     
-  - import:
-      dojo: computing-101
+#  - import:
+#      dojo: computing-101
 #      module: assembly-crash-course
-    visibility:
-      start: "2025-08-21T12:00:00-07:00"
-      stop: "2025-10-31T23:59:59-07:00"
+#    visibility:
+#      start: "2025-08-21T12:00:00-07:00"
+#      stop: "2025-10-31T23:59:59-07:00"
     
   - id: reverse-engineering
     name: "Reverse Engineering"
